@@ -1,0 +1,789 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ClassDiagram MajorVersion="1" MinorVersion="1">
+  <Class Name="WinFormsApp1.Forms.application.Dto.ApplicationListBoxDto">
+    <Position X="26.75" Y="6.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAACAAAIAAAAAAAAAAAAAAAAAAAAAAAAAAAAACAAAAA=</HashCode>
+      <FileName>Forms\application\Dto\ApplicationListBoxDto.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="WinFormsApp1.application.AddApplicationForm">
+    <Position X="3.25" Y="7.75" Width="1.5" />
+    <Compartments>
+      <Compartment Name="Fields" Collapsed="true" />
+      <Compartment Name="Methods" Collapsed="true" />
+    </Compartments>
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAACAAAhBAAAGAAAACAgAAAAAAAIAAAAAAAAA=</HashCode>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="WinFormsApp1.application.ApplicationForm">
+    <Position X="15.5" Y="1" Width="1.5" />
+    <Members>
+      <Field Name="addBtn" Hidden="true" />
+      <Field Name="applicationListBox" Hidden="true" />
+      <Field Name="components" Hidden="true" />
+      <Field Name="dateLabel" Hidden="true" />
+      <Field Name="depLabel" Hidden="true" />
+      <Field Name="descLabel" Hidden="true" />
+      <Method Name="Dispose" Hidden="true" />
+      <Field Name="empLabel" Hidden="true" />
+      <Method Name="InitializeComponent" Hidden="true" />
+      <Field Name="label1" Hidden="true" />
+      <Field Name="label2" Hidden="true" />
+      <Field Name="label3" Hidden="true" />
+      <Field Name="label4" Hidden="true" />
+      <Field Name="label5" Hidden="true" />
+      <Field Name="label7" Hidden="true" />
+      <Field Name="mainLabel" Hidden="true" />
+      <Field Name="printBtn" Hidden="true" />
+      <Field Name="statusCBox" Hidden="true" />
+      <Field Name="topicLabel" Hidden="true" />
+    </Members>
+    <TypeIdentifier>
+      <HashCode>AAAAAACAACAEAJAgAAKDAAQCgAIIAAAAgICQCAAACAg=</HashCode>
+      <FileName>Forms\application\ApplicationForm.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="WinFormsApp1.applicationStatus.AddApplicationStatusForm">
+    <Position X="6.75" Y="9" Width="1.5" />
+    <Compartments>
+      <Compartment Name="Fields" Collapsed="true" />
+      <Compartment Name="Methods" Collapsed="true" />
+    </Compartments>
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAACAAABAAAAKAAAACAAAAAAAAAIAAAAAAAAA=</HashCode>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="WinFormsApp1.applicationStatus.ApplicationStatusForm">
+    <Position X="6.75" Y="3" Width="1.5" />
+    <Members>
+      <Field Name="addBtn" Hidden="true" />
+      <Field Name="clearBtn" Hidden="true" />
+      <Field Name="components" Hidden="true" />
+      <Field Name="dataGridView1" Hidden="true" />
+      <Field Name="deleteBtn" Hidden="true" />
+      <Method Name="Dispose" Hidden="true" />
+      <Field Name="editBtn" Hidden="true" />
+      <Method Name="InitializeComponent" Hidden="true" />
+      <Field Name="label1" Hidden="true" />
+      <Field Name="NameFormLabel" Hidden="true" />
+      <Field Name="searchBtn" Hidden="true" />
+      <Field Name="searchComboBox1" Hidden="true" />
+      <Field Name="searchTextBox" Hidden="true" />
+      <Field Name="selectLabel" Hidden="true" />
+    </Members>
+    <TypeIdentifier>
+      <HashCode>AgAKAgEAASAAAJACAACABBBCAggABAQAAoCABACAAAA=</HashCode>
+      <FileName>Forms\applicationStatus\ApplicationStatusForm.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="WinFormsApp1.applicationStatus.EditApplicationStatusForm">
+    <Position X="8.5" Y="9" Width="1.5" />
+    <Compartments>
+      <Compartment Name="Fields" Collapsed="true" />
+      <Compartment Name="Methods" Collapsed="true" />
+    </Compartments>
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAACAAAJAAAAKAABACAAAAAAAAAAAAAAAAAAA=</HashCode>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="WinFormsApp1.Forms.authorization.DTO.AuthDto">
+    <Position X="23.25" Y="4.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AIAAAAAAAAAAAAAAAAAAAAAAAAAAAAACAgAQAAACAAA=</HashCode>
+      <FileName>Forms\authorization\DTO\AuthDto.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="WinFormsApp1.authorization.AddAuthForm">
+    <Position X="10.25" Y="1" Width="1.5" />
+    <Members>
+      <Method Name="Dispose" Hidden="true" />
+      <Method Name="InitializeComponent" Hidden="true" />
+    </Members>
+    <Compartments>
+      <Compartment Name="Fields" Collapsed="true" />
+    </Compartments>
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAACAAABAAAACAAIEiAEAAABAAAIAAQACAAAA=</HashCode>
+      <FileName>Forms\authorization\AddAuthForm.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="WinFormsApp1.authorization.AuthForm">
+    <Position X="8.5" Y="3" Width="1.5" />
+    <Members>
+      <Field Name="aboutBtn" Hidden="true" />
+      <Field Name="addBtn" Hidden="true" />
+      <Field Name="clearBtn" Hidden="true" />
+      <Field Name="components" Hidden="true" />
+      <Field Name="dataGridView1" Hidden="true" />
+      <Field Name="deleteBtn" Hidden="true" />
+      <Method Name="Dispose" Hidden="true" />
+      <Field Name="editBtn" Hidden="true" />
+      <Method Name="InitializeComponent" Hidden="true" />
+      <Field Name="label1" Hidden="true" />
+      <Field Name="NameFormLabel" Hidden="true" />
+      <Field Name="searchBtn" Hidden="true" />
+      <Field Name="searchComboBox1" Hidden="true" />
+      <Field Name="searchTextBox" Hidden="true" />
+      <Field Name="selectLabel" Hidden="true" />
+    </Members>
+    <TypeIdentifier>
+      <HashCode>AAAKAgEAASAAAJACAACABBBCAggABAQACoDABACAAAA=</HashCode>
+      <FileName>Forms\authorization\AuthForm.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="WinFormsApp1.authorization.EditAuthForm">
+    <Position X="13.75" Y="3" Width="1.5" />
+    <Members>
+      <Field Name="clearBtn" Hidden="true" />
+      <Field Name="components" Hidden="true" />
+      <Method Name="Dispose" Hidden="true" />
+      <Field Name="editBtn" Hidden="true" />
+      <Field Name="fullNameLabel" Hidden="true" />
+      <Method Name="InitializeComponent" Hidden="true" />
+      <Field Name="label1" Hidden="true" />
+      <Field Name="label2" Hidden="true" />
+      <Field Name="label3" Hidden="true" />
+      <Field Name="label4" Hidden="true" />
+      <Field Name="label5" Hidden="true" />
+      <Field Name="logTBox" Hidden="true" />
+      <Field Name="postComboBox" Hidden="true" />
+      <Field Name="pswdTBox" Hidden="true" />
+    </Members>
+    <TypeIdentifier>
+      <HashCode>AAAIAAAAACAAANAAABCAAJEiAAAAAAAAAAAARACAAAA=</HashCode>
+      <FileName>Forms\authorization\EditAuthForm.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="WinFormsApp1.department.AddDepartmentForm">
+    <Position X="3.25" Y="6.25" Width="1.5" />
+    <Compartments>
+      <Compartment Name="Fields" Collapsed="true" />
+      <Compartment Name="Methods" Collapsed="true" />
+    </Compartments>
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAACAAABAAAAKAAAACAAAAAAAAAMAAAAAAAAA=</HashCode>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="WinFormsApp1.department.EditDepartmentForm">
+    <Position X="5" Y="9" Width="1.5" />
+    <Compartments>
+      <Compartment Name="Fields" Collapsed="true" />
+      <Compartment Name="Methods" Collapsed="true" />
+    </Compartments>
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAACAAAJAAAAKAABACAAAAAAAAAEAAAAAAAAA=</HashCode>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="WinFormsApp1.depatment.DepartmentForm">
+    <Position X="12" Y="3.5" Width="1.5" />
+    <Members>
+      <Field Name="addBtn" Hidden="true" />
+      <Field Name="clearBtn" Hidden="true" />
+      <Field Name="components" Hidden="true" />
+      <Field Name="dataGridView1" Hidden="true" />
+      <Field Name="deleteBtn" Hidden="true" />
+      <Method Name="Dispose" Hidden="true" />
+      <Field Name="editBtn" Hidden="true" />
+      <Method Name="InitializeComponent" Hidden="true" />
+      <Field Name="label1" Hidden="true" />
+      <Field Name="NameFormLabel" Hidden="true" />
+      <Field Name="searchBtn" Hidden="true" />
+      <Field Name="searchComboBox1" Hidden="true" />
+      <Field Name="searchTextBox" Hidden="true" />
+      <Field Name="selectLabel" Hidden="true" />
+    </Members>
+    <TypeIdentifier>
+      <HashCode>AAAKAgEAASAAAJACAACABBBCBggABAQAAoCABACAAAA=</HashCode>
+      <FileName>Forms\department\DepartmentForm.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="WinFormsApp1.Forms.employee.DTO.EmployeeDto">
+    <Position X="25" Y="6.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAACAAAAAAAAAAAAABAAAAQABAABAAAAAQAAAAAAAAA=</HashCode>
+      <FileName>Forms\employee\DTO\EmployeeDto.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="WinFormsApp1.Forms.employee.DTO.EquipmentListDto">
+    <Position X="26.75" Y="4.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAEAAAAAAAAAAAIAAQAAAEAAAAAAAgAAAAAAAA=</HashCode>
+      <FileName>Forms\employee\DTO\EquipmentListDto.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="WinFormsApp1.employee.AboutEmpForm">
+    <Position X="3.25" Y="1" Width="1.5" />
+    <Members>
+      <Field Name="components" Hidden="true" />
+      <Field Name="dataGridView1" Hidden="true" />
+      <Field Name="depLabel" Hidden="true" />
+      <Method Name="Dispose" Hidden="true" />
+      <Field Name="fNameLabel" Hidden="true" />
+      <Method Name="InitializeComponent" Hidden="true" />
+      <Field Name="label1" Hidden="true" />
+      <Field Name="label2" Hidden="true" />
+      <Field Name="label3" Hidden="true" />
+      <Field Name="label4" Hidden="true" />
+      <Field Name="label5" Hidden="true" />
+      <Field Name="label6" Hidden="true" />
+      <Field Name="nameLabel" Hidden="true" />
+      <Field Name="sNameLabel" Hidden="true" />
+    </Members>
+    <TypeIdentifier>
+      <HashCode>AAACAAAAACAAABSAAAKAAAACCAgAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>Forms\employee\AboutEmpForm.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="WinFormsApp1.employee.AddEmpForm">
+    <Position X="3.25" Y="9.25" Width="1.5" />
+    <Compartments>
+      <Compartment Name="Fields" Collapsed="true" />
+      <Compartment Name="Methods" Collapsed="true" />
+    </Compartments>
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAACAAABBAAAKAAAACAgAAAAAAAIAAAIAAAAA=</HashCode>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="WinFormsApp1.employee.EditEmpForm">
+    <Position X="10.25" Y="3.25" Width="1.5" />
+    <Members>
+      <Field Name="button1" Hidden="true" />
+      <Field Name="components" Hidden="true" />
+      <Field Name="depComboBox" Hidden="true" />
+      <Method Name="Dispose" Hidden="true" />
+      <Field Name="editBtn" Hidden="true" />
+      <Field Name="fnameTBox" Hidden="true" />
+      <Method Name="InitializeComponent" Hidden="true" />
+      <Field Name="label1" Hidden="true" />
+      <Field Name="label2" Hidden="true" />
+      <Field Name="label3" Hidden="true" />
+      <Field Name="label4" Hidden="true" />
+      <Field Name="label5" Hidden="true" />
+      <Field Name="nameTBox" Hidden="true" />
+      <Field Name="snameTBox" Hidden="true" />
+    </Members>
+    <TypeIdentifier>
+      <HashCode>AAAIAAAAACAAAJBAAAKAAIACAgAIAAAAAAAABICAQAA=</HashCode>
+      <FileName>Forms\employee\EditEmpForm.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="WinFormsApp1.employee.EmployeeForm">
+    <Position X="5" Y="5" Width="1.5" />
+    <Members>
+      <Field Name="aboutBtn" Hidden="true" />
+      <Field Name="addBtn" Hidden="true" />
+      <Field Name="clearBtn" Hidden="true" />
+      <Field Name="components" Hidden="true" />
+      <Field Name="dataGridView1" Hidden="true" />
+      <Field Name="deleteBtn" Hidden="true" />
+      <Method Name="Dispose" Hidden="true" />
+      <Field Name="editBtn" Hidden="true" />
+      <Method Name="InitializeComponent" Hidden="true" />
+      <Field Name="label1" Hidden="true" />
+      <Field Name="NameFormLabel" Hidden="true" />
+      <Field Name="printBtn" Hidden="true" />
+      <Field Name="searchBtn" Hidden="true" />
+      <Field Name="searchComboBox1" Hidden="true" />
+      <Field Name="searchTextBox" Hidden="true" />
+      <Field Name="selectLabel" Hidden="true" />
+    </Members>
+    <TypeIdentifier>
+      <HashCode>AAAAAgEAASAAAJAAAACBBBBCAggAAAAAAIBAAAAAAAA=</HashCode>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="WinFormsApp1.Forms.equipment.DTO.EquipmentDto">
+    <Position X="23.25" Y="6.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAgAAAAAAAAACQAAAEAABAAAAgAAAAAEAA=</HashCode>
+      <FileName>Forms\equipment\DTO\EquipmentDto.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="WinFormsApp1.equipment.AboutEquipmentForm">
+    <Position X="5" Y="1" Width="1.5" />
+    <Members>
+      <Field Name="components" Hidden="true" />
+      <Field Name="dataGridView1" Hidden="true" />
+      <Field Name="dateLabel" Hidden="true" />
+      <Field Name="depLabel" Hidden="true" />
+      <Field Name="descLabel" Hidden="true" />
+      <Method Name="Dispose" Hidden="true" />
+      <Field Name="fNameLabel" Hidden="true" />
+      <Method Name="InitializeComponent" Hidden="true" />
+      <Field Name="label1" Hidden="true" />
+      <Field Name="label10" Hidden="true" />
+      <Field Name="label11" Hidden="true" />
+      <Field Name="label12" Hidden="true" />
+      <Field Name="label17" Hidden="true" />
+      <Field Name="label18" Hidden="true" />
+      <Field Name="label19" Hidden="true" />
+      <Field Name="label2" Hidden="true" />
+      <Field Name="label20" Hidden="true" />
+      <Field Name="label3" Hidden="true" />
+      <Field Name="label4" Hidden="true" />
+      <Field Name="label5" Hidden="true" />
+      <Field Name="label6" Hidden="true" />
+      <Field Name="label7" Hidden="true" />
+      <Field Name="modelLabel" Hidden="true" />
+      <Field Name="nameEmpLabel" Hidden="true" />
+      <Field Name="nameLabel" Hidden="true" />
+      <Field Name="serLabel" Hidden="true" />
+      <Field Name="sNameLabel" Hidden="true" />
+      <Field Name="statusLabel" Hidden="true" />
+      <Field Name="typeLabel" Hidden="true" />
+    </Members>
+    <TypeIdentifier>
+      <HashCode>eAACAAAAACAAABSAEBKAAAACCIoAAAABAQAAAAAACDA=</HashCode>
+      <FileName>Forms\equipment\AboutEquipmentForm.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="WinFormsApp1.equipment.AddEquipmentForm">
+    <Position X="3.25" Y="2.75" Width="1.5" />
+    <Members>
+      <Method Name="Dispose" Hidden="true" />
+      <Method Name="InitializeComponent" Hidden="true" />
+    </Members>
+    <Compartments>
+      <Compartment Name="Fields" Collapsed="true" />
+    </Compartments>
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAADAAAhAAAAKAAIADAAIAABAAAIgAEACAAAA=</HashCode>
+      <FileName>Forms\equipment\AddEquipmentForm.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="WinFormsApp1.equipment.EditEquipmentForm">
+    <Position X="6.75" Y="6.5" Width="1.5" />
+    <Members>
+      <Field Name="addBtn" Hidden="true" />
+      <Field Name="button1" Hidden="true" />
+      <Field Name="components" Hidden="true" />
+      <Field Name="dateLabel" Hidden="true" />
+      <Field Name="descTBox" Hidden="true" />
+      <Method Name="Dispose" Hidden="true" />
+      <Method Name="InitializeComponent" Hidden="true" />
+      <Field Name="label1" Hidden="true" />
+      <Field Name="label2" Hidden="true" />
+      <Field Name="label3" Hidden="true" />
+      <Field Name="label4" Hidden="true" />
+      <Field Name="label5" Hidden="true" />
+      <Field Name="label6" Hidden="true" />
+      <Field Name="label7" Hidden="true" />
+      <Field Name="label8" Hidden="true" />
+      <Field Name="modelTBox" Hidden="true" />
+      <Field Name="nameTBox" Hidden="true" />
+      <Field Name="serTBox" Hidden="true" />
+      <Field Name="statusComboBox" Hidden="true" />
+      <Field Name="typeComboBox" Hidden="true" />
+    </Members>
+    <TypeIdentifier>
+      <HashCode>EAAIAAAAADAAAhAAAAKAAIADAAIIAAAAAIgAFACAAAA=</HashCode>
+      <FileName>Forms\equipment\EditEquipmentForm.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="WinFormsApp1.equipment.EquipmentForm">
+    <Position X="12" Y="7" Width="1.5" />
+    <Members>
+      <Field Name="aboutBtn" Hidden="true" />
+      <Field Name="addBtn" Hidden="true" />
+      <Field Name="clearBtn" Hidden="true" />
+      <Field Name="components" Hidden="true" />
+      <Field Name="dataGridView1" Hidden="true" />
+      <Field Name="deleteBtn" Hidden="true" />
+      <Method Name="Dispose" Hidden="true" />
+      <Field Name="editBtn" Hidden="true" />
+      <Method Name="InitializeComponent" Hidden="true" />
+      <Field Name="label1" Hidden="true" />
+      <Field Name="NameFormLabel" Hidden="true" />
+      <Field Name="searchBtn" Hidden="true" />
+      <Field Name="searchComboBox1" Hidden="true" />
+      <Field Name="searchTextBox" Hidden="true" />
+      <Field Name="selectLabel" Hidden="true" />
+    </Members>
+    <TypeIdentifier>
+      <HashCode>AAAKIgEAASAEAJACAACABBBCAggIBAQAAoDABACAIAA=</HashCode>
+      <FileName>Forms\equipment\EquipmentForm.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="WinFormsApp1.EquipStatus.AddStatusEquipForm">
+    <Position X="8.5" Y="1" Width="1.5" />
+    <Members>
+      <Method Name="Dispose" Hidden="true" />
+      <Method Name="InitializeComponent" Hidden="true" />
+    </Members>
+    <Compartments>
+      <Compartment Name="Fields" Collapsed="true" />
+    </Compartments>
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAACAAABAAAAKAAAACAAAAABAAAIAAAACAAAA=</HashCode>
+      <FileName>Forms\EquipStatus\AddStatusEquipForm.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="WinFormsApp1.EquipStatus.EditStatusEquipForm">
+    <Position X="13.75" Y="5.5" Width="1.5" />
+    <Members>
+      <Field Name="clearBtn" Hidden="true" />
+      <Field Name="components" Hidden="true" />
+      <Method Name="Dispose" Hidden="true" />
+      <Field Name="editBtn" Hidden="true" />
+      <Method Name="InitializeComponent" Hidden="true" />
+      <Field Name="label1" Hidden="true" />
+      <Field Name="label3" Hidden="true" />
+      <Field Name="nameTBox" Hidden="true" />
+    </Members>
+    <TypeIdentifier>
+      <HashCode>AAAIAAAAACAAAJEAAAKAAJACAAAAAAAAAAAABACAAAA=</HashCode>
+      <FileName>Forms\EquipStatus\EditStatusEquipForm.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="WinFormsApp1.EquipStatus.EquipStatusForm">
+    <Position X="15.5" Y="4.5" Width="1.5" />
+    <Members>
+      <Field Name="addBtn" Hidden="true" />
+      <Field Name="clearBtn" Hidden="true" />
+      <Field Name="components" Hidden="true" />
+      <Field Name="dataGridView1" Hidden="true" />
+      <Field Name="deleteBtn" Hidden="true" />
+      <Method Name="Dispose" Hidden="true" />
+      <Field Name="editBtn" Hidden="true" />
+      <Method Name="InitializeComponent" Hidden="true" />
+      <Field Name="label1" Hidden="true" />
+      <Field Name="NameFormLabel" Hidden="true" />
+      <Field Name="searchBtn" Hidden="true" />
+      <Field Name="searchComboBox1" Hidden="true" />
+      <Field Name="searchTextBox" Hidden="true" />
+      <Field Name="selectLabel" Hidden="true" />
+    </Members>
+    <TypeIdentifier>
+      <HashCode>AgAKAgEAASAAAJACAACABBBCAggABAQAAoCABACAAAA=</HashCode>
+      <FileName>Forms\EquipStatus\EquipStatusForm.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="WinFormsApp1.Forms.ExportForm">
+    <Position X="15.5" Y="8" Width="1.5" />
+    <Members>
+      <Method Name="Dispose" Hidden="true" />
+      <Method Name="InitializeComponent" Hidden="true" />
+    </Members>
+    <Compartments>
+      <Compartment Name="Fields" Collapsed="true" />
+    </Compartments>
+    <TypeIdentifier>
+      <HashCode>AQAEAAAAACAAABAAAACAAAACAAAAAAAAAAAAAABAAAA=</HashCode>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="WinFormsApp1.Forms.EXPORT.ExportService">
+    <Position X="23.25" Y="1" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAAAAAAAQEAAAAgAAAAAAAAQAA=</HashCode>
+      <FileName>Forms\EXPORT\ExportService.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="WinFormsApp1.Forms.MoveHistory.DTO.MoveHistoryDto">
+    <Position X="25" Y="4.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAACAAAAAAAgAABAAAAAAAAAAAAAAAABAgAAAAAAAAA=</HashCode>
+      <FileName>Forms\MoveHistory\DTO\MoveHistoryDto.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="WinFormsApp1.MoveHistory.AddMoveHistoryForm">
+    <Position X="5" Y="2.75" Width="1.5" />
+    <Members>
+      <Method Name="Dispose" Hidden="true" />
+      <Method Name="InitializeComponent" Hidden="true" />
+    </Members>
+    <Compartments>
+      <Compartment Name="Fields" Collapsed="true" />
+    </Compartments>
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAACAAABAABACAAIQCAAIAABAAAIEAAACAAAA=</HashCode>
+      <FileName>Forms\MoveHistory\AddMoveHistoryForm.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="WinFormsApp1.MoveHistory.EditMoveHistoryForm">
+    <Position X="17.25" Y="8" Width="1.5" />
+    <Members>
+      <Field Name="addBtn" Hidden="true" />
+      <Field Name="button1" Hidden="true" />
+      <Field Name="components" Hidden="true" />
+      <Field Name="dateLabel" Hidden="true" />
+      <Field Name="descriptionTBox" Hidden="true" />
+      <Method Name="Dispose" Hidden="true" />
+      <Field Name="empComboBox" Hidden="true" />
+      <Field Name="equipComboBox" Hidden="true" />
+      <Method Name="InitializeComponent" Hidden="true" />
+      <Field Name="label1" Hidden="true" />
+      <Field Name="label2" Hidden="true" />
+      <Field Name="label3" Hidden="true" />
+      <Field Name="label4" Hidden="true" />
+      <Field Name="label5" Hidden="true" />
+    </Members>
+    <TypeIdentifier>
+      <HashCode>AAAIAAAAACAAABAABACAAIQCAAIoAAAAAIEABACAAAA=</HashCode>
+      <FileName>Forms\MoveHistory\EditMoveHistoryForm.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="WinFormsApp1.MoveHistory.MoveHistoryForm">
+    <Position X="10.25" Y="5.75" Width="1.5" />
+    <Members>
+      <Field Name="addBtn" Hidden="true" />
+      <Field Name="clearBtn" Hidden="true" />
+      <Field Name="components" Hidden="true" />
+      <Field Name="dataGridView1" Hidden="true" />
+      <Field Name="deleteBtn" Hidden="true" />
+      <Method Name="Dispose" Hidden="true" />
+      <Field Name="editBtn" Hidden="true" />
+      <Method Name="InitializeComponent" Hidden="true" />
+      <Field Name="label1" Hidden="true" />
+      <Field Name="NameFormLabel" Hidden="true" />
+      <Field Name="printBtn" Hidden="true" />
+      <Field Name="searchBtn" Hidden="true" />
+      <Field Name="searchComboBox1" Hidden="true" />
+      <Field Name="searchTextBox" Hidden="true" />
+      <Field Name="selectLabel" Hidden="true" />
+    </Members>
+    <TypeIdentifier>
+      <HashCode>AAAKAgEAASAEAJCCAACBBBBCAggABAQAAoCABACAAAA=</HashCode>
+      <FileName>Forms\MoveHistory\MoveHistoryForm.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="WinFormsApp1.post.AddPostForm">
+    <Position X="6.75" Y="1" Width="1.5" />
+    <Members>
+      <Method Name="Dispose" Hidden="true" />
+      <Method Name="InitializeComponent" Hidden="true" />
+    </Members>
+    <Compartments>
+      <Compartment Name="Fields" Collapsed="true" />
+    </Compartments>
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAACAAABAAAAKAAAACAAAAABAAAIAAAACEAAA=</HashCode>
+      <FileName>Forms\post\AddPostForm.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="WinFormsApp1.post.EditPostForm">
+    <Position X="8.5" Y="6.5" Width="1.5" />
+    <Members>
+      <Field Name="accessLvlcomboBox" Hidden="true" />
+      <Field Name="clearBtn" Hidden="true" />
+      <Field Name="components" Hidden="true" />
+      <Method Name="Dispose" Hidden="true" />
+      <Field Name="editBtn" Hidden="true" />
+      <Method Name="InitializeComponent" Hidden="true" />
+      <Field Name="label1" Hidden="true" />
+      <Field Name="label3" Hidden="true" />
+      <Field Name="label4" Hidden="true" />
+      <Field Name="nameTBox" Hidden="true" />
+    </Members>
+    <TypeIdentifier>
+      <HashCode>AAAIAAAAACAAAJQAAAKAAJACAAAAAAAAAAAABACEAAA=</HashCode>
+      <FileName>Forms\post\EditPostForm.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="WinFormsApp1.post.PostForm">
+    <Position X="17.25" Y="4.5" Width="1.5" />
+    <Members>
+      <Field Name="addBtn" Hidden="true" />
+      <Field Name="clearBtn" Hidden="true" />
+      <Field Name="components" Hidden="true" />
+      <Field Name="dataGridView1" Hidden="true" />
+      <Field Name="deleteBtn" Hidden="true" />
+      <Method Name="Dispose" Hidden="true" />
+      <Field Name="editBtn" Hidden="true" />
+      <Method Name="InitializeComponent" Hidden="true" />
+      <Field Name="label1" Hidden="true" />
+      <Field Name="NameFormLabel" Hidden="true" />
+      <Field Name="searchBtn" Hidden="true" />
+      <Field Name="searchComboBox1" Hidden="true" />
+      <Field Name="searchTextBox" Hidden="true" />
+      <Field Name="selectLabel" Hidden="true" />
+    </Members>
+    <TypeIdentifier>
+      <HashCode>AAAKAgEAASAAAJACAACABBBCAggABAQAAoCABACAAAA=</HashCode>
+      <FileName>Forms\post\PostForm.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="WinFormsApp1.typeOfEquip.AddTypeForm">
+    <Position X="13.75" Y="1" Width="1.5" />
+    <Members>
+      <Method Name="Dispose" Hidden="true" />
+      <Method Name="InitializeComponent" Hidden="true" />
+    </Members>
+    <Compartments>
+      <Compartment Name="Fields" Collapsed="true" />
+    </Compartments>
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAACAAABAAAAKAAAQCAAAAABAAAIAAAACAAAA=</HashCode>
+      <FileName>Forms\typeOfEquip\AddTypeForm.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="WinFormsApp1.typeOfEquip.EditTypeForm">
+    <Position X="12" Y="1" Width="1.5" />
+    <Members>
+      <Field Name="clearBtn" Hidden="true" />
+      <Field Name="components" Hidden="true" />
+      <Field Name="descriptionTBox" Hidden="true" />
+      <Method Name="Dispose" Hidden="true" />
+      <Field Name="editBtn" Hidden="true" />
+      <Method Name="InitializeComponent" Hidden="true" />
+      <Field Name="label1" Hidden="true" />
+      <Field Name="label3" Hidden="true" />
+      <Field Name="label4" Hidden="true" />
+      <Field Name="nameTBox" Hidden="true" />
+    </Members>
+    <TypeIdentifier>
+      <HashCode>AAAIAAAAACAAAJQAAAKAAJQCAAAAAAAAAAAABACAAAA=</HashCode>
+      <FileName>Forms\typeOfEquip\EditTypeForm.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="WinFormsApp1.TypeOfEquip.TypeOfEquipForm">
+    <Position X="17.25" Y="1" Width="1.5" />
+    <Members>
+      <Field Name="addBtn" Hidden="true" />
+      <Field Name="clearBtn" Hidden="true" />
+      <Field Name="components" Hidden="true" />
+      <Field Name="dataGridView1" Hidden="true" />
+      <Field Name="deleteBtn" Hidden="true" />
+      <Method Name="Dispose" Hidden="true" />
+      <Field Name="editBtn" Hidden="true" />
+      <Method Name="InitializeComponent" Hidden="true" />
+      <Field Name="label1" Hidden="true" />
+      <Field Name="NameFormLabel" Hidden="true" />
+      <Field Name="searchBtn" Hidden="true" />
+      <Field Name="searchComboBox1" Hidden="true" />
+      <Field Name="searchTextBox" Hidden="true" />
+      <Field Name="selectLabel" Hidden="true" />
+    </Members>
+    <TypeIdentifier>
+      <HashCode>AAAKAgEAASAAAJACAACABBBCAggARAQAAoCABACAAAA=</HashCode>
+      <FileName>Forms\typeOfEquip\TypeOfEquipForm.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="WinFormsApp1.Form1">
+    <Position X="13.75" Y="8" Width="1.5" />
+    <Members>
+      <Field Name="button1" Hidden="true" />
+      <Field Name="button2" Hidden="true" />
+      <Field Name="components" Hidden="true" />
+      <Method Name="Dispose" Hidden="true" />
+      <Method Name="InitializeComponent" Hidden="true" />
+      <Field Name="label1" Hidden="true" />
+      <Field Name="label2" Hidden="true" />
+      <Field Name="label3" Hidden="true" />
+      <Field Name="textBox1" Hidden="true" />
+      <Field Name="textBox2" Hidden="true" />
+    </Members>
+    <TypeIdentifier>
+      <HashCode>ACAAAAAAACAAABAAAACAAAACAAAYAAAAEAAAAAAAAAA=</HashCode>
+      <FileName>Forms\Form1.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="WinFormsApp1.MainForm">
+    <Position X="3.25" Y="5" Width="1.5" />
+    <Members>
+      <Field Name="applicationBtn" Hidden="true" />
+      <Field Name="authBtn" Hidden="true" />
+      <Field Name="components" Hidden="true" />
+      <Field Name="departmentBtn" Hidden="true" />
+      <Method Name="Dispose" Hidden="true" />
+      <Field Name="employeeBtn" Hidden="true" />
+      <Field Name="equipBtn" Hidden="true" />
+      <Field Name="groupBox1" Hidden="true" />
+      <Field Name="groupBox2" Hidden="true" />
+      <Field Name="groupBox3" Hidden="true" />
+      <Method Name="InitializeComponent" Hidden="true" />
+      <Field Name="label1" Hidden="true" />
+      <Field Name="label2" Hidden="true" />
+      <Field Name="moveHistoryBtn" Hidden="true" />
+      <Field Name="NameLabel" Hidden="true" />
+      <Field Name="postBtn" Hidden="true" />
+      <Field Name="statusApplicationBtn" Hidden="true" />
+      <Field Name="statusEquipBtn" Hidden="true" />
+      <Field Name="typeEquipBtn" Hidden="true" />
+    </Members>
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAACAAABBQCQCIAEACAgAAAIAAACACAIAAgAA=</HashCode>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="WinFormsApp1.Models.Application">
+    <Position X="31" Y="16" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAACAAAIAAAgAAAAAAAAAAAAAAAAAAABAAAAACACAAA=</HashCode>
+      <FileName>Models\Application.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="WinFormsApp1.Models.ApplicationStatus">
+    <Position X="25.75" Y="18.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAACAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>Models\ApplicationStatus.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="WinFormsApp1.Models.Authorization">
+    <Position X="29.25" Y="14.25" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAEAAAAAAAAAAAAAAAACAAAQAAACAAA=</HashCode>
+      <FileName>Models\Authorization.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="WinFormsApp1.Models.Department">
+    <Position X="31" Y="14.25" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAACAAAAAAAAAAAAABAAAAQAAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>Models\Department.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="WinFormsApp1.Models.Employee">
+    <Position X="27.5" Y="14.25" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAACAAAAAAAAgAAAAAAAAAQABAABAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>Models\Employee.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="WinFormsApp1.Models.Equipment">
+    <Position X="25.75" Y="14.25" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAIAAAgAAAAAAAAAAQAAAEAAAAhAAgAAAAAEAA=</HashCode>
+      <FileName>Models\Equipment.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="WinFormsApp1.Models.EquipmentStatus">
+    <Position X="25.75" Y="17" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAACAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>Models\EquipmentStatus.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="WinFormsApp1.Models.MovementHistory">
+    <Position X="29.25" Y="17.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAACAAAAAAAgAAAAAAAAAAAAIAAAAAABAAAAAAACAAA=</HashCode>
+      <FileName>Models\MovementHistory.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="WinFormsApp1.Models.MyDbContext">
+    <Position X="27.5" Y="16.25" Width="1.5" />
+    <Members>
+      <Method Name="OnModelCreatingPartial" Hidden="true" />
+    </Members>
+    <TypeIdentifier>
+      <HashCode>AAAADAAAARRQAAAABCAAAAQAGAAAAAAAAAAAAAAAAAE=</HashCode>
+      <FileName>Models\MyDbContext.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="WinFormsApp1.Models.Post">
+    <Position X="31" Y="18.25" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>ABACAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>Models\Post.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="WinFormsApp1.Models.TypeOfEquipment">
+    <Position X="29.25" Y="16" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAACAAAAAAAgAAAAAAAAAAQAAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>Models\TypeOfEquipment.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Font Name="Segoe UI" Size="9" />
+</ClassDiagram>
